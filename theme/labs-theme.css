@@ -31,7 +31,8 @@
   --lab-font-body: 'Satoshi', 'Inter', 'Helvetica Neue', sans-serif;
   --lab-font-mono: 'JetBrains Mono', 'Consolas', monospace;
   --lab-ease: cubic-bezier(0.16, 1, 0.3, 1);
-  color-scheme: dark;
+  /* No color-scheme here: a scheme mismatch makes Chrome paint opaque
+     backgrounds behind cross-origin iframes (PayPal buttons). */
 }
 
 html {
