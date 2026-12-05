@@ -12,6 +12,17 @@
  * Never use #0a6cff as text on the background (4.4:1) or #5c6580 for body copy.
  */
 
+/* Labs faces, self-hosted (see theme/fonts/README.md): font-src 'self' covers
+ * them, so the CSP needs no new host. Only the weights the site uses ship;
+ * 600 resolves to 700 per CSS font matching. */
+@font-face { font-family: 'Cabinet Grotesk'; src: url('/theme/fonts/cabinet-grotesk-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cabinet Grotesk'; src: url('/theme/fonts/cabinet-grotesk-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cabinet Grotesk'; src: url('/theme/fonts/cabinet-grotesk-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cabinet Grotesk'; src: url('/theme/fonts/cabinet-grotesk-800.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Satoshi'; src: url('/theme/fonts/satoshi-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Satoshi'; src: url('/theme/fonts/satoshi-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Satoshi'; src: url('/theme/fonts/satoshi-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+
 :root {
   --lab-bg: #05070c;
   --lab-surface: #090c14;

@@ -61,6 +61,19 @@ describe('labs theme wiring', () => {
     if (style > -1 && style < head) expect(at, `${page}: theme link must precede inline <style>`).toBeLessThan(style);
   });
 
+  it('self-hosts every @font-face file it declares, as real woff2 under /theme/fonts/', () => {
+    const css = read('theme/labs-theme.css');
+    const urls = [...css.matchAll(/@font-face\s*\{[^}]*url\('([^']+)'\)/g)].map((m) => m[1]);
+    expect(urls.length).toBeGreaterThanOrEqual(2);
+    for (const url of urls) {
+      expect(url, 'font must be same-origin (CSP font-src self)').toMatch(/^\/theme\/fonts\/[\w-]+\.woff2$/);
+      const file = join(ROOT, url.slice(1));
+      expect(existsSync(file), `${url} missing`).toBe(true);
+      expect(readFileSync(file).subarray(0, 4).toString('latin1'), `${url} is not woff2`).toBe('wOF2');
+    }
+    for (const family of ['Cabinet Grotesk', 'Satoshi']) expect(css).toContain(`font-family: '${family}'`);
+  });
+
   it.each(adminPages)('%s (admin console) stays unthemed', (page) => {
     expect(read(page)).not.toContain('/theme/labs-theme.css');
   });
