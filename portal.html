@@ -27,21 +27,22 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
 <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Archivo+Black&display=swap" rel="stylesheet" />
-  <style>
+  <link rel="stylesheet" href="/theme/labs-theme.css">
+<style>
     /* ─── Reset & Base ─── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --bg: #080f1e;
-      --card: #111827;
+      --card: #0d111c;
       --card-border: #222226;
       --card-hover: #1e1e22;
-      --text: #f0ede8;
-      --text-sec: #b8b3ab;
-      --text-muted: #6b6760;
-      --accent-start: #1E3A8A;
-      --accent-end: #3B82F6;
-      --accent: linear-gradient(135deg, #1E3A8A, #3B82F6);
-      --accent-solid: #1E3A8A;
+      --text: #eef2fb;
+      --text-sec: #9aa4bd;
+      --text-muted: #7a84a0;
+      --accent-start: #0854cc;
+      --accent-end: #2e85ff;
+      --accent: linear-gradient(135deg, #0854cc, #0a6cff);
+      --accent-solid: #0854cc;
       --green: #4ade80;
       --red: #f87171;
       --yellow: #fbbf24;
@@ -55,7 +56,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     }
     html { font-size: 16px; scroll-behavior: smooth; }
     body {
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       background: var(--bg);
       color: var(--text);
       min-height: 100vh;
@@ -65,7 +66,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     a { color: inherit; text-decoration: none; }
     button { cursor: pointer; font-family: inherit; border: none; outline: none; }
     input { font-family: inherit; outline: none; }
-    h1, h2, h3, h4 { font-family: 'Archivo Black', sans-serif; line-height: 1.15; }
+    h1, h2, h3, h4 { font-family: 'Cabinet Grotesk','Archivo Black', sans-serif; line-height: 1.15; }
     img { max-width: 100%; display: block; }
 
     /* ─── Scrollbar ─── */
@@ -91,7 +92,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       font-weight: 600;
       letter-spacing: 0.3px;
     }
-    .pill.genesis { background: rgba(30,58,138,0.18); color: #3B82F6; border: 1px solid rgba(59,130,246,0.3); }
+    .pill.genesis { background: rgba(8,84,204,0.18); color: #2e85ff; border: 1px solid rgba(10,108,255,0.3); }
     .pill.obsidian { background: rgba(255,215,0,0.12); color: #ffd700; border: 1px solid rgba(255,215,0,0.25); }
     .pill.ember { background: rgba(205,127,50,0.15); color: #cd7f32; border: 1px solid rgba(205,127,50,0.3); }
     .pill.chrome { background: rgba(168,168,168,0.15); color: #c0c0c0; border: 1px solid rgba(192,192,192,0.3); }
@@ -109,7 +110,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     .spinner {
       width: 20px; height: 20px;
       border: 2px solid rgba(255,255,255,0.15);
-      border-top-color: #3B82F6;
+      border-top-color: #2e85ff;
       border-radius: 50%;
       animation: spin 0.7s linear infinite;
       display: inline-block;
@@ -143,7 +144,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     .section-title {
       font-size: 22px;
       margin-bottom: 8px;
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
     }
     .section-sub {
       font-size: 14px;
@@ -165,7 +166,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       font-size: 18px;
       color: var(--text);
       margin-bottom: 8px;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       font-weight: 600;
     }
     .empty-state p { font-size: 14px; max-width: 340px; margin: 0 auto 20px; }
@@ -184,7 +185,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     .tag-red { background: rgba(248,113,113,0.12); color: var(--red); }
     .tag-blue { background: rgba(96,165,250,0.12); color: var(--blue); }
     .tag-gray { background: rgba(255,255,255,0.07); color: var(--text-muted); }
-    .tag-orange { background: rgba(30,58,138,0.15); color: #3B82F6; }
+    .tag-orange { background: rgba(8,84,204,0.15); color: #2e85ff; }
 
     /* ─── LOGIN SCREEN ─── */
     #login-screen {
@@ -205,7 +206,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       transform: translateX(-50%);
       width: 600px;
       height: 600px;
-      background: radial-gradient(circle, rgba(30,58,138,0.08) 0%, transparent 70%);
+      background: radial-gradient(circle, rgba(8,84,204,0.08) 0%, transparent 70%);
       pointer-events: none;
     }
     .login-card {
@@ -228,7 +229,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     }
     .login-logo .shield { width: 38px; height: 38px; }
     .login-logo .brand-name {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 24px;
       background: var(--accent);
       -webkit-background-clip: text;
@@ -240,7 +241,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       color: var(--text);
       text-align: center;
       margin-bottom: 10px;
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
     }
     .input-wrap {
       position: relative;
@@ -258,7 +259,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     }
     .input-wrap input:focus {
       border-color: var(--accent-solid);
-      background: rgba(30,58,138,0.04);
+      background: rgba(8,84,204,0.04);
     }
     .input-wrap input::placeholder { color: var(--text-muted); }
     .login-btn {
@@ -270,7 +271,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       border-radius: var(--radius-sm);
       font-size: 16px;
       font-weight: 700;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       cursor: pointer;
       transition: opacity var(--transition), transform var(--transition);
       display: flex;
@@ -328,7 +329,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       gap: 8px;
     }
     .nav-brand-text .AUREVON {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 16px;
       background: var(--accent);
       -webkit-background-clip: text;
@@ -441,7 +442,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       position: absolute;
       top: 0; right: 0;
       width: 300px; height: 100%;
-      background: radial-gradient(ellipse at right center, rgba(30,58,138,0.07) 0%, transparent 70%);
+      background: radial-gradient(ellipse at right center, rgba(8,84,204,0.07) 0%, transparent 70%);
       pointer-events: none;
     }
     .welcome-banner h2 {
@@ -465,7 +466,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       padding: 22px 24px;
       transition: border-color var(--transition);
     }
-    .stat-card:hover { border-color: rgba(30,58,138,0.3); }
+    .stat-card:hover { border-color: rgba(8,84,204,0.3); }
     .stat-label {
       font-size: 12px;
       font-weight: 600;
@@ -475,7 +476,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       margin-bottom: 8px;
     }
     .stat-value {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 28px;
       color: var(--text);
       line-height: 1;
@@ -504,7 +505,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       letter-spacing: 0.5px;
       color: var(--text-muted);
       margin-bottom: 14px;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       font-weight: 600;
     }
     .deal-property {
@@ -531,7 +532,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       letter-spacing: 0.5px;
       color: var(--text-muted);
       margin-bottom: 14px;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       font-weight: 600;
     }
     .discord-connected {
@@ -591,7 +592,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     }
     .step-item.current .step-dot {
       border-color: var(--accent-solid);
-      box-shadow: 0 0 0 3px rgba(30,58,138,0.2);
+      box-shadow: 0 0 0 3px rgba(8,84,204,0.2);
     }
     .step-label {
       font-size: 10px;
@@ -616,7 +617,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       overflow: hidden;
       transition: border-color var(--transition), transform var(--transition);
     }
-    .nft-card:hover { border-color: rgba(30,58,138,0.35); transform: translateY(-2px); }
+    .nft-card:hover { border-color: rgba(8,84,204,0.35); transform: translateY(-2px); }
     .nft-image-wrap {
       aspect-ratio: 1;
       display: flex;
@@ -637,7 +638,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       margin-bottom: 4px;
     }
     .nft-serial {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 15px;
       color: var(--text);
       margin-bottom: 8px;
@@ -715,7 +716,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     }
     .total-row .total-label { color: var(--text-muted); }
     .total-row .total-amount {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 20px;
       background: var(--accent);
       -webkit-background-clip: text;
@@ -759,7 +760,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       letter-spacing: 0.5px;
       color: var(--text-muted);
       margin-bottom: 18px;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       font-weight: 600;
     }
     .field-row {
@@ -783,7 +784,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       border-radius: var(--radius-sm);
       color: var(--text);
       font-size: 14px;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       transition: border-color var(--transition);
     }
     .field-input:focus { border-color: var(--accent-solid); }
@@ -796,7 +797,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       border-radius: var(--radius-sm);
       font-size: 13px;
       font-weight: 600;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       transition: opacity var(--transition);
     }
     .save-name-btn:hover { opacity: 0.85; }
@@ -812,7 +813,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       border-radius: var(--radius-sm);
       color: var(--text-sec);
       font-size: 14px;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       transition: all var(--transition);
       text-decoration: none;
     }
@@ -844,7 +845,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       gap: 20px;
     }
     .loading-logo {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 32px;
       background: var(--accent);
       -webkit-background-clip: text;
@@ -1543,7 +1544,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
 
   function getNFTPlaceholderSVG(type, tierClass) {
     const colors = {
-      genesis: ['#1E3A8A', '#3B82F6'],
+      genesis: ['#0854cc', '#0a6cff'],
       obsidian: ['#ffd700', '#b8860b'],
       ember: ['#cd7f32', '#a0522d'],
       chrome: ['#c0c0c0', '#888'],
@@ -1564,7 +1565,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
         <rect width="200" height="200" fill="#111"/>
         <path d="M100 20L160 55V130C160 158 133 178 100 188C67 178 40 158 40 130V55L100 20Z" fill="url(#nftg${Math.random().toString(36).slice(2,6)})" opacity="0.9"/>
         <path d="M78 98L93 113L124 82" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-        <text x="100" y="160" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="11" font-family="DM Sans,sans-serif" font-weight="600" letter-spacing="1">${(type||'Aurevon').toUpperCase().slice(0,8)}</text>
+        <text x="100" y="160" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="11" font-family="Satoshi,DM Sans,sans-serif" font-weight="600" letter-spacing="1">${(type||'Aurevon').toUpperCase().slice(0,8)}</text>
       </svg>`;
   }
 

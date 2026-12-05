@@ -1,0 +1,86 @@
+/* Aurevon shared theme — the labs.aurevonvc.com look for every public page.
+ *
+ * Linked once per page, BEFORE the page's own inline <style>, so page rules
+ * keep winning on equal specificity. Pages carry their colours as literal
+ * hex values (rewritten to this palette), so a missing or stale copy of this
+ * file never leaves a page unstyled — it only adds the cross-page layer below.
+ *
+ * Tokens mirror aurevon-labs style.css :root. Contrast on --lab-bg (#05070c):
+ *   text #eef2fb 17:1 · muted #9aa4bd 8.1:1 · subtle #7a84a0 5.4:1
+ *   accent-as-text #2e85ff 5.7:1 · glow #4da3ff 7.7:1
+ *   white on fill #0a6cff 4.6:1 · white on #0854cc 6.7:1
+ * Never use #0a6cff as text on the background (4.4:1) or #5c6580 for body copy.
+ */
+
+/* Labs faces, self-hosted (see theme/fonts/README.md): font-src 'self' covers
+ * them, so the CSP needs no new host. Only the weights the site uses ship;
+ * 600 resolves to 700 per CSS font matching. */
+@font-face { font-family: 'Cabinet Grotesk'; src: url('/theme/fonts/cabinet-grotesk-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cabinet Grotesk'; src: url('/theme/fonts/cabinet-grotesk-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cabinet Grotesk'; src: url('/theme/fonts/cabinet-grotesk-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cabinet Grotesk'; src: url('/theme/fonts/cabinet-grotesk-800.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Satoshi'; src: url('/theme/fonts/satoshi-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Satoshi'; src: url('/theme/fonts/satoshi-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Satoshi'; src: url('/theme/fonts/satoshi-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+
+:root {
+  --lab-bg: #05070c;
+  --lab-surface: #090c14;
+  --lab-surface-2: #0d111c;
+  --lab-surface-3: #10141f;
+  --lab-border: #232a3d;
+  --lab-border-strong: #2e3852;
+  --lab-text: #eef2fb;
+  --lab-text-muted: #9aa4bd;
+  --lab-text-subtle: #7a84a0;
+  --lab-primary: #0a6cff;
+  --lab-primary-hover: #2e85ff;
+  --lab-primary-active: #0854cc;
+  --lab-glow: #00c2ff;
+  --lab-glow-2: #4da3ff;
+  --lab-font-display: 'Cabinet Grotesk', 'General Sans', 'Helvetica Neue', sans-serif;
+  --lab-font-body: 'Satoshi', 'Inter', 'Helvetica Neue', sans-serif;
+  --lab-font-mono: 'JetBrains Mono', 'Consolas', monospace;
+  --lab-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  /* No color-scheme here: a scheme mismatch makes Chrome paint opaque
+     backgrounds behind cross-origin iframes (PayPal buttons). */
+}
+
+html {
+  background-color: var(--lab-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  text-wrap: balance;
+  letter-spacing: -0.01em;
+}
+
+::selection {
+  background: rgba(10, 108, 255, 0.35);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--lab-glow-2);
+  outline-offset: 3px;
+}
+
+/* Scrollbar: thin navy track with an electric-blue thumb. */
+html {
+  scrollbar-color: var(--lab-border-strong) var(--lab-bg);
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--lab-bg); }
+::-webkit-scrollbar-thumb {
+  background: var(--lab-border-strong);
+  border-radius: 9999px;
+  border: 2px solid var(--lab-bg);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--lab-primary); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

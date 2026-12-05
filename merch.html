@@ -17,18 +17,19 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Archivo+Black&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.7.1/default/snipcart.css" />
-  <style>
+  <link rel="stylesheet" href="/theme/labs-theme.css">
+<style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --bg:        #0A0A0A;
-      --card:      #111827;
-      --text:      #f0ede8;
-      --text-sec:  #b8b3ab;
-      --text-muted:#6b6760;
-      --accent-a:  #1E3A8A;
-      --accent-b:  #3B82F6;
-      --grad:      linear-gradient(135deg, #1E3A8A, #3B82F6);
+      --bg:        #05070c;
+      --card:      #0d111c;
+      --text:      #eef2fb;
+      --text-sec:  #9aa4bd;
+      --text-muted:#7a84a0;
+      --accent-a:  #0854cc;
+      --accent-b:  #2e85ff;
+      --grad:      linear-gradient(135deg, #0854cc, #0a6cff);
       --card-bg:   rgba(255,255,255,0.03);
       --card-bdr:  rgba(255,255,255,0.07);
       --radius:    14px;
@@ -38,7 +39,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     body {
       background: var(--bg);
       color: var(--text);
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       font-weight: 400;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
@@ -66,7 +67,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       text-decoration: none;
     }
     .nav-brand span {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 1.15rem;
       color: var(--text);
       letter-spacing: 0.04em;
@@ -88,8 +89,8 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     }
     .nav-links a:hover { color: var(--text); background: rgba(255,255,255,0.06); }
     .nav-links a.active {
-      background-color: rgba(30,58,138,0.08);
-      border: 1px solid rgba(30,58,138,0.35);
+      background-color: rgba(8,84,204,0.08);
+      border: 1px solid rgba(8,84,204,0.35);
       color: var(--accent-a);
     }
     @media (max-width: 768px) {
@@ -115,11 +116,11 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse 70% 55% at 50% 0%, rgba(30,58,138,0.12) 0%, transparent 70%);
+      background: radial-gradient(ellipse 70% 55% at 50% 0%, rgba(8,84,204,0.12) 0%, transparent 70%);
       pointer-events: none;
     }
     .hero-title {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: clamp(2.8rem, 7vw, 5.5rem);
       line-height: 1;
       letter-spacing: -0.02em;
@@ -143,16 +144,16 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
 
     /* ── PRODUCT CARD STYLES ──────────────────────────────────────── */
     .product-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:14px;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s;}
-    .product-card:hover{transform:translateY(-5px);border-color:rgba(30,58,138,0.35);box-shadow:0 20px 50px rgba(30,58,138,0.12);}
+    .product-card:hover{transform:translateY(-5px);border-color:rgba(8,84,204,0.35);box-shadow:0 20px 50px rgba(8,84,204,0.12);}
     .product-img{aspect-ratio:1/1;overflow:hidden;background:#080810;display:flex;align-items:center;justify-content:center;}
     .product-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
     .product-card:hover .product-img img{transform:scale(1.05);}
     .product-info{padding:1.1rem;}
-    .product-name{font-family:'Archivo Black',sans-serif;font-size:0.95rem;color:#f0ede8;margin:0 0 0.3rem;}
-    .product-desc{font-size:0.78rem;color:#b8b3ab;line-height:1.5;margin:0 0 0.7rem;}
-    .product-price{font-family:'Archivo Black',sans-serif;font-size:1.2rem;background:linear-gradient(135deg,#1E3A8A,#3B82F6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:0.7rem;}
-    .product-buy-btn{width:100%;padding:0.7rem;border:none;border-radius:8px;background:linear-gradient(135deg,#1E3A8A,#3B82F6);color:#fff;font-family:'Archivo Black',sans-serif;font-size:0.82rem;cursor:pointer;transition:transform .15s,box-shadow .15s;}
-    .product-buy-btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(30,58,138,0.35);}
+    .product-name{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:0.95rem;color:#eef2fb;margin:0 0 0.3rem;}
+    .product-desc{font-size:0.78rem;color:#9aa4bd;line-height:1.5;margin:0 0 0.7rem;}
+    .product-price{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1.2rem;background:linear-gradient(135deg,#0854cc,#0a6cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:0.7rem;}
+    .product-buy-btn{width:100%;padding:0.7rem;border:none;border-radius:8px;background:linear-gradient(135deg,#0854cc,#0a6cff);color:#fff;font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:0.82rem;cursor:pointer;transition:transform .15s,box-shadow .15s;}
+    .product-buy-btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(8,84,204,0.35);}
 
     /* ── IMAGE PLACEHOLDER (no photo yet; merch-patch.js also applies it to broken images) ── */
     .product-placeholder {
@@ -184,11 +185,11 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse 60% 50% at 50% 100%, rgba(30,58,138,0.08) 0%, transparent 70%);
+      background: radial-gradient(ellipse 60% 50% at 50% 100%, rgba(8,84,204,0.08) 0%, transparent 70%);
       pointer-events: none;
     }
     .drops-title {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: clamp(1.6rem, 3.5vw, 2.2rem);
       color: var(--text);
       margin-bottom: 1rem;
@@ -216,7 +217,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       text-decoration: none;
       border-radius: 10px;
       padding: 0.75rem 1.6rem;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       font-size: 0.92rem;
       font-weight: 600;
       transition: opacity .2s, transform .15s;
@@ -227,8 +228,8 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      background: rgba(59,130,246,0.08);
-      border: 1px solid rgba(59,130,246,0.3);
+      background: rgba(10,108,255,0.08);
+      border: 1px solid rgba(10,108,255,0.3);
       border-radius: 999px;
       padding: 0.55rem 1.2rem;
       font-size: 0.85rem;
@@ -272,7 +273,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     <li><a href="portal.html">Portal</a></li>
   </ul>
   <!-- Snipcart cart button -->
-  <button class="snipcart-checkout" style="background:none;border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:6px 12px;color:#f0ede8;cursor:pointer;display:flex;align-items:center;gap:6px;font-family:'DM Sans',sans-serif;font-size:0.82rem;">
+  <button class="snipcart-checkout" style="background:none;border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:6px 12px;color:#eef2fb;cursor:pointer;display:flex;align-items:center;gap:6px;font-family:'Satoshi','DM Sans',sans-serif;font-size:0.82rem;">
     🛒 <span class="snipcart-items-count">0</span>
   </button>
 </nav>
@@ -664,7 +665,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       </div>
 
       <!-- PRODUCT 19: Aurevon Operator Backpack — Slim Pro -->
-      <div class="product-card" style="border-color:rgba(59,130,246,0.25);background:linear-gradient(180deg,rgba(59,130,246,0.04),rgba(255,255,255,0.03));">
+      <div class="product-card" style="border-color:rgba(10,108,255,0.25);background:linear-gradient(180deg,rgba(10,108,255,0.04),rgba(255,255,255,0.03));">
         <div class="product-img">
           <img src="https://hyperagent.com/api/files/usergenerated/threads/cmokuz84z02o607adaqu03h5a/images/abc3854e-2609-42a9-ae7b-195e25445a4f.png" alt="Aurevon Operator Backpack" loading="lazy">
         </div>
@@ -820,11 +821,11 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
 <div class="footer-wrap">
 
 <style>
-.aurevon-global-foot{margin-top:0;padding:1.6rem 1rem;border-top:1px solid rgba(255,255,255,0.07);background:#050510;color:#6b6760;font-size:0.78rem;font-family:'DM Sans',sans-serif;}
+.aurevon-global-foot{margin-top:0;padding:1.6rem 1rem;border-top:1px solid rgba(255,255,255,0.07);background:#090c14;color:#7a84a0;font-size:0.78rem;font-family:'Satoshi','DM Sans',sans-serif;}
 .aurevon-global-foot .row{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;}
 .aurevon-global-foot .links{display:flex;gap:1.2rem;flex-wrap:wrap;}
-.aurevon-global-foot a{color:#b8b3ab;text-decoration:none;transition:color .2s;}
-.aurevon-global-foot a:hover{color:#1E3A8A;}
+.aurevon-global-foot a{color:#9aa4bd;text-decoration:none;transition:color .2s;}
+.aurevon-global-foot a:hover{color:#4da3ff;}
 .aurevon-global-foot .social{display:flex;gap:.8rem;align-items:center;}
 </style>
 <footer class="aurevon-global-foot">
@@ -883,7 +884,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       n.id = 'store-soon-banner';
       n.setAttribute('role', 'status');
       n.textContent = '🛒 The Aurevon store is opening soon — checkout is not yet live. Check back shortly.';
-      n.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#1a1713;color:#f0ede8;border-top:1px solid rgba(255,255,255,.12);padding:.7rem 1rem;text-align:center;font-family:\'DM Sans\',sans-serif;font-size:.85rem;';
+      n.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#090c14;color:#eef2fb;border-top:1px solid rgba(255,255,255,.12);padding:.7rem 1rem;text-align:center;font-family:\'Satoshi\',\'DM Sans\',sans-serif;font-size:.85rem;';
       document.body.appendChild(n);
     }
   }

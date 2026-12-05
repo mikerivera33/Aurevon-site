@@ -10,23 +10,24 @@
 <title>Aurevon NFT | 004 Chrome</title>
 <meta name="description" content="004 Chrome — the lifetime edition Aurevon Shield in polished chrome. Minted once per lifetime member at $349.99 one-time.">
 <link rel="canonical" href="https://www.aurevonvc.com/004_Chrome">
+<link rel="stylesheet" href="/theme/labs-theme.css">
 <style>
-  body { margin: 0; background: #050510; min-height: 100vh; overflow-y: auto; background: linear-gradient(180deg, #0A0A0A 0%, #050510 100%); font-family: 'DM Sans', sans-serif; }
-  .nft-wrapper { position: relative; width: min(400px, 90vw); aspect-ratio: 1 / 1; height: auto; border-radius: 20px; box-shadow: 0 25px 60px rgba(30,58,138,0.15); transform-style: preserve-3d; transition: transform 0.1s ease-out; border: 1px solid rgba(255,255,255,0.05); background: #080810; }
+  body { margin: 0; background: #090c14; min-height: 100vh; overflow-y: auto; background: linear-gradient(180deg, #05070c 0%, #090c14 100%); font-family: 'Satoshi','DM Sans', sans-serif; }
+  .nft-wrapper { position: relative; width: min(400px, 90vw); aspect-ratio: 1 / 1; height: auto; border-radius: 20px; box-shadow: 0 25px 60px rgba(8,84,204,0.15); transform-style: preserve-3d; transition: transform 0.1s ease-out; border: 1px solid rgba(255,255,255,0.05); background: #080810; }
   .art-layer { position: absolute; inset: 0; border-radius: 20px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
   canvas { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 20px; z-index: 1; }
-  svg, img.logo-layer { position: relative; z-index: 5; width: 65%; height: 65%; filter: drop-shadow(0 0 20px rgba(30,58,138,0.4)); transform: translateZ(40px); object-fit: contain; border-radius: 12px; }
+  svg, img.logo-layer { position: relative; z-index: 5; width: 65%; height: 65%; filter: drop-shadow(0 0 20px rgba(8,84,204,0.4)); transform: translateZ(40px); object-fit: contain; border-radius: 12px; }
 
   /* ── Aurevon brand additions ────────────────────────────────────────── */
   .aurevon-top-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(12,12,14,0.85);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,0.06);padding:0.7rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;}
-  .aurevon-logo{display:flex;align-items:center;gap:8px;color:#f0ede8;text-decoration:none;font-family:'Archivo Black',sans-serif;font-size:1rem;}
-  .aurevon-back{color:#b8b3ab;text-decoration:none;font-size:0.85rem;font-weight:600;}
-  .aurevon-back:hover{color:#1E3A8A;}
-  .aurevon-info{max-width:720px;margin:0 auto;padding:1.5rem 2rem 4rem;text-align:center;color:#f0ede8;font-family:'DM Sans',sans-serif;}
-  .aurevon-info h1{font-family:'Archivo Black',sans-serif;font-size:clamp(2rem,5vw,3rem);background:linear-gradient(135deg,#1E3A8A,#3B82F6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin:0 0 0.4rem;}
-  .aurevon-info p{color:#b8b3ab;line-height:1.65;font-size:0.95rem;margin:0 0 1.4rem;}
-  .aurevon-mint-cta{display:inline-flex;align-items:center;gap:8px;padding:0.95rem 2rem;border-radius:10px;background:linear-gradient(135deg,#1E3A8A,#3B82F6);color:#fff;font-family:'Archivo Black',sans-serif;text-decoration:none;font-size:0.95rem;letter-spacing:0.02em;box-shadow:0 8px 24px rgba(30,58,138,0.32);transition:transform .2s,box-shadow .2s;}
-  .aurevon-mint-cta:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(30,58,138,0.45);color:#fff;}
+  .aurevon-logo{display:flex;align-items:center;gap:8px;color:#eef2fb;text-decoration:none;font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1rem;}
+  .aurevon-back{color:#9aa4bd;text-decoration:none;font-size:0.85rem;font-weight:600;}
+  .aurevon-back:hover{color:#4da3ff;}
+  .aurevon-info{max-width:720px;margin:0 auto;padding:1.5rem 2rem 4rem;text-align:center;color:#eef2fb;font-family:'Satoshi','DM Sans',sans-serif;}
+  .aurevon-info h1{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:clamp(2rem,5vw,3rem);background:linear-gradient(135deg,#0854cc,#0a6cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin:0 0 0.4rem;}
+  .aurevon-info p{color:#9aa4bd;line-height:1.65;font-size:0.95rem;margin:0 0 1.4rem;}
+  .aurevon-mint-cta{display:inline-flex;align-items:center;gap:8px;padding:0.95rem 2rem;border-radius:10px;background:linear-gradient(135deg,#0854cc,#0a6cff);color:#fff;font-family:'Cabinet Grotesk','Archivo Black',sans-serif;text-decoration:none;font-size:0.95rem;letter-spacing:0.02em;box-shadow:0 8px 24px rgba(8,84,204,0.32);transition:transform .2s,box-shadow .2s;}
+  .aurevon-mint-cta:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(8,84,204,0.45);color:#fff;}
 
 </style>
 <!-- Vercel Web Analytics -->
@@ -82,7 +83,7 @@
       vx:(Math.random()-0.5)*0.3, vy:(Math.random()-0.5)*0.3,
       s:Math.random()*1.8+0.4, a:Math.random()*0.3+0.05
     }));
-    const colors = { '1':['30,58,138','59,130,246'], '2':['30,64,175','59,130,246'], '3':['50,180,255','30,58,138'], '4':['180,180,200','30,58,138'], '5':['30,58,138','59,130,246'] }[type];
+    const colors = { '1':['8,84,204','10,108,255'], '2':['8,84,204','10,108,255'], '3':['0,194,255','8,84,204'], '4':['180,180,200','8,84,204'], '5':['8,84,204','10,108,255'] }[type];
     
     function frame(){
       t+=0.01;
@@ -98,7 +99,7 @@
         }
       }
       if(type==='3'){
-        ctx.strokeStyle='rgba(50,180,255,0.025)'; ctx.lineWidth=0.5;
+        ctx.strokeStyle='rgba(0,194,255,0.025)'; ctx.lineWidth=0.5;
         for(let x=0;x<W;x+=20){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke();}
         for(let y=0;y<H;y+=20){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke();}
       }
@@ -109,7 +110,7 @@
       }
       if(type==='5'){
         const g=ctx.createRadialGradient(W/2,H/2,0,W/2,H/2,W*0.4);
-        g.addColorStop(0,'rgba(30,58,138,'+(0.03+Math.sin(t)*0.015)+')'); g.addColorStop(1,'transparent');
+        g.addColorStop(0,'rgba(8,84,204,'+(0.03+Math.sin(t)*0.015)+')'); g.addColorStop(1,'transparent');
         ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
       }
 
@@ -134,11 +135,11 @@
 
 
 <style>
-.aurevon-global-foot{margin-top:0;padding:1.6rem 1rem;border-top:1px solid rgba(255,255,255,0.07);background:#050510;color:#6b6760;font-size:0.78rem;font-family:'DM Sans',sans-serif;}
+.aurevon-global-foot{margin-top:0;padding:1.6rem 1rem;border-top:1px solid rgba(255,255,255,0.07);background:#090c14;color:#7a84a0;font-size:0.78rem;font-family:'Satoshi','DM Sans',sans-serif;}
 .aurevon-global-foot .row{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;}
 .aurevon-global-foot .links{display:flex;gap:1.2rem;flex-wrap:wrap;}
-.aurevon-global-foot a{color:#b8b3ab;text-decoration:none;transition:color .2s;}
-.aurevon-global-foot a:hover{color:#1E3A8A;}
+.aurevon-global-foot a{color:#9aa4bd;text-decoration:none;transition:color .2s;}
+.aurevon-global-foot a:hover{color:#4da3ff;}
 .aurevon-global-foot .social{display:flex;gap:.8rem;align-items:center;}
 </style>
 <footer class="aurevon-global-foot">
