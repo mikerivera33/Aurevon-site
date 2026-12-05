@@ -18,53 +18,54 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/theme/labs-theme.css">
 <style>
-:root{--bg:#0A0A0A;--sf:#111827;--tx:#f0ede8;--tx2:#b8b3ab;--tm:#6b6760;--o1:#1E3A8A;--o2:#3B82F6;--o3:#1E40AF;--gl:rgba(255,255,255,0.05);}
+:root{--bg:#05070c;--sf:#0d111c;--tx:#eef2fb;--tx2:#9aa4bd;--tm:#7a84a0;--o1:#0854cc;--o2:#2e85ff;--o3:#0854cc;--gl:rgba(255,255,255,0.05);}
 *,*::before,*::after{box-sizing:border-box;}
 html{scroll-behavior:smooth;scroll-padding-top:60px;}
-html,body{margin:0;padding:0;background:var(--bg);color:var(--tx);font-family:'DM Sans',sans-serif;line-height:1.55;}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--tx);font-family:'Satoshi','DM Sans',sans-serif;line-height:1.55;}
 body{overflow-x:hidden;}
-a{color:var(--o2);text-decoration:none;}a:hover{color:var(--o1);}
-.lt{font-family:'Archivo Black',sans-serif;letter-spacing:-0.02em;}
+a{color:var(--o2);text-decoration:none;}a:hover{color:#4da3ff;}
+.lt{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;letter-spacing:-0.02em;}
 .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem);}
 .nav{position:fixed;top:0;left:0;right:0;z-index:80;background:rgba(12,12,14,0.72);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,0.06);}
 .ni{display:flex;align-items:center;justify-content:space-between;padding:0.7rem 0;}
 .nl{display:flex;align-items:center;gap:0.55rem;}.nl svg{border-radius:6px;}
-.nk{display:flex;gap:1.6rem;font-size:0.88rem;color:var(--tx2);}.nk a{color:var(--tx2);}.nk a:hover{color:var(--o1);}
-.btn{display:inline-flex;align-items:center;gap:0.4rem;padding:0.6rem 1.1rem;border-radius:10px;background:linear-gradient(135deg,var(--o1),var(--o2));color:#fff;font-family:'Archivo Black',sans-serif;font-size:0.82rem;letter-spacing:0.02em;box-shadow:0 8px 24px rgba(30,58,138,0.28);transition:transform .2s,box-shadow .2s;cursor:pointer;border:none;}
-.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px rgba(30,58,138,0.4);color:#fff;}
+.nk{display:flex;gap:1.6rem;font-size:0.88rem;color:var(--tx2);}.nk a{color:var(--tx2);}.nk a:hover{color:#4da3ff;}
+.btn{display:inline-flex;align-items:center;gap:0.4rem;padding:0.6rem 1.1rem;border-radius:10px;background:linear-gradient(135deg,var(--o1),#0a6cff);color:#fff;font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:0.82rem;letter-spacing:0.02em;box-shadow:0 8px 24px rgba(8,84,204,0.28);transition:transform .2s,box-shadow .2s;cursor:pointer;border:none;}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px rgba(8,84,204,0.4);color:#fff;}
 .btn-g{display:inline-flex;align-items:center;gap:0.4rem;padding:0.6rem 1.1rem;border-radius:10px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);color:var(--tx);font-weight:600;font-size:0.85rem;cursor:pointer;transition:background .2s;}
 .btn-g:hover{background:rgba(255,255,255,0.08);color:var(--tx);}
-.discord-btn{display:inline-flex;align-items:center;gap:8px;padding:0.7rem 1.4rem;border-radius:10px;background:#5865F2;color:#fff;font-family:'Archivo Black',sans-serif;font-size:0.85rem;box-shadow:0 6px 20px rgba(88,101,242,0.3);transition:transform .2s,box-shadow .2s;}
+.discord-btn{display:inline-flex;align-items:center;gap:8px;padding:0.7rem 1.4rem;border-radius:10px;background:#5865F2;color:#fff;font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:0.85rem;box-shadow:0 6px 20px rgba(88,101,242,0.3);transition:transform .2s,box-shadow .2s;}
 .discord-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(88,101,242,0.45);color:#fff;}
 @media(max-width:760px){.nk{display:none;}}
 section{position:relative;padding:clamp(4.5rem,7vw,6rem) 0 clamp(3rem,5vw,5rem);display:flex;flex-direction:column;justify-content:center;scroll-margin-top:60px;}
 section.short{min-height:auto;padding:clamp(2.5rem,5vw,4rem) 0;}
 .si{width:100%;}
-.h2{font-family:'Archivo Black',sans-serif;font-size:clamp(2rem,5vw,3.2rem);margin:0 0 0.5rem;line-height:1.1;}
+.h2{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:clamp(2rem,5vw,3.2rem);margin:0 0 0.5rem;line-height:1.1;}
 .mesh{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;}
 .blob{position:absolute;border-radius:50%;filter:blur(80px);animation:fl 12s ease-in-out infinite;}
 @keyframes fl{0%{transform:translate(0,0) scale(1);}50%{transform:translate(-35px,35px) scale(0.92);}100%{transform:translate(0,0) scale(1);}}
 .noise::before{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");background-size:256px;opacity:0.04;mix-blend-mode:overlay;}
 .rv{opacity:1;transform:translateY(0);transition:opacity .6s ease,transform .6s ease;}.rv.in{opacity:1;transform:translateY(0);}
 .faq-item{border-bottom:1px solid rgba(255,255,255,0.06);padding:1rem 0;}
-.faq-q{font-family:'Archivo Black',sans-serif;font-size:0.95rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;}
-.faq-q::after{content:'+';color:var(--o1);font-size:1.3rem;transition:transform .3s;flex-shrink:0;}
+.faq-q{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:0.95rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;}
+.faq-q::after{content:'+';color:#4da3ff;font-size:1.3rem;transition:transform .3s;flex-shrink:0;}
 .faq-item.open .faq-q::after{transform:rotate(45deg);}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s ease;font-size:0.88rem;color:var(--tx2);line-height:1.6;}
 .faq-item.open .faq-a{max-height:600px;padding-top:0.8rem;}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;counter-reset:step;}
 @media(max-width:700px){.steps{grid-template-columns:1fr;}}
 .step{counter-increment:step;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:16px;padding:1.5rem;text-align:center;position:relative;}
-.step::before{content:counter(step);font-family:'Archivo Black',sans-serif;font-size:2.5rem;background:linear-gradient(135deg,var(--o1),var(--o2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block;margin-bottom:0.5rem;}
-.step h3{font-family:'Archivo Black',sans-serif;font-size:0.95rem;margin:0 0 0.4rem;}
+.step::before{content:counter(step);font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:2.5rem;background:linear-gradient(135deg,var(--o1),#0a6cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block;margin-bottom:0.5rem;}
+.step h3{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:0.95rem;margin:0 0 0.4rem;}
 .step p{font-size:0.82rem;color:var(--tx2);margin:0;line-height:1.5;}
 .tier-compare{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
 @media(max-width:700px){.tier-compare{grid-template-columns:1fr;}}
 .tier{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:16px;padding:1.5rem;text-align:center;}
-.tier.featured{border-color:rgba(30,58,138,0.3);background:linear-gradient(180deg,rgba(30,58,138,0.04),rgba(255,255,255,0.03));}
-.tier .tname{font-family:'Archivo Black',sans-serif;font-size:1rem;margin-top:0;background:linear-gradient(135deg,var(--o1),var(--o2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:0.3rem;}
-.tier .tprice{font-family:'Archivo Black',sans-serif;font-size:1.5rem;margin-bottom:0.6rem;}
+.tier.featured{border-color:rgba(8,84,204,0.3);background:linear-gradient(180deg,rgba(8,84,204,0.04),rgba(255,255,255,0.03));}
+.tier .tname{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1rem;margin-top:0;background:linear-gradient(135deg,var(--o1),#0a6cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:0.3rem;}
+.tier .tprice{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1.5rem;margin-bottom:0.6rem;}
 .tier ul{list-style:none;padding:0;margin:0 0 1rem;text-align:left;font-size:0.82rem;color:var(--tx2);}
 .tier li{padding:0.3rem 0;border-bottom:1px solid rgba(255,255,255,0.04);display:flex;align-items:center;gap:6px;}
 .tier li::before{content:'✓';color:var(--o2);font-weight:700;font-size:0.75rem;}
@@ -74,18 +75,18 @@ footer{padding:2rem 0;border-top:1px solid rgba(255,255,255,0.07);color:var(--tm
 .comm-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;max-width:800px;margin:0 auto;}
 @media(max-width:640px){.comm-grid{grid-template-columns:1fr;}}
 .comm-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:2rem 1.8rem;text-align:center;position:relative;transition:transform .35s,border-color .35s,box-shadow .35s;}
-.comm-card:hover{transform:translateY(-4px);border-color:rgba(30,58,138,0.3);box-shadow:0 20px 50px rgba(30,58,138,0.12);}
-.comm-card.best{border:2px solid rgba(30,58,138,0.35);background:linear-gradient(180deg,rgba(30,58,138,0.05),rgba(255,255,255,0.03));}
+.comm-card:hover{transform:translateY(-4px);border-color:rgba(8,84,204,0.3);box-shadow:0 20px 50px rgba(8,84,204,0.12);}
+.comm-card.best{border:2px solid rgba(8,84,204,0.35);background:linear-gradient(180deg,rgba(8,84,204,0.05),rgba(255,255,255,0.03));}
 .comm-card .cc-icon{font-size:2.5rem;margin-bottom:0.6rem;}
-.comm-card .cc-name{font-family:'Archivo Black',sans-serif;font-size:1.15rem;margin-top:0;background:linear-gradient(135deg,var(--o1),var(--o2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:0.15rem;}
-.comm-card .cc-price{font-family:'Archivo Black',sans-serif;font-size:2rem;margin-bottom:0.1rem;}
+.comm-card .cc-name{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1.15rem;margin-top:0;background:linear-gradient(135deg,var(--o1),#0a6cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:0.15rem;}
+.comm-card .cc-price{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:2rem;margin-bottom:0.1rem;}
 .comm-card .cc-billing{font-size:0.78rem;color:var(--tm);margin-bottom:1rem;}
 .comm-card .cc-list{list-style:none;padding:0;margin:0 0 1.2rem;text-align:left;}
 .comm-card .cc-list li{padding:0.35rem 0;border-bottom:1px solid rgba(255,255,255,0.04);font-size:0.82rem;color:var(--tx2);display:flex;align-items:center;gap:7px;}
 .comm-card .cc-list li::before{content:'✓';color:var(--o2);font-weight:700;font-size:0.75rem;flex-shrink:0;}
 
-.btn-cta{display:inline-flex;align-items:center;justify-content:center;width:100%;padding:0.75rem 1.2rem;border:none;border-radius:10px;background:linear-gradient(135deg,#1E3A8A,#3B82F6);color:#fff;font-family:'Archivo Black',sans-serif;font-size:0.85rem;letter-spacing:0.02em;cursor:pointer;box-shadow:0 8px 24px rgba(30,58,138,0.28);transition:transform .2s,box-shadow .2s;}
-.btn-cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(30,58,138,0.4);}
+.btn-cta{display:inline-flex;align-items:center;justify-content:center;width:100%;padding:0.75rem 1.2rem;border:none;border-radius:10px;background:linear-gradient(135deg,#0854cc,#0a6cff);color:#fff;font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:0.85rem;letter-spacing:0.02em;cursor:pointer;box-shadow:0 8px 24px rgba(8,84,204,0.28);transition:transform .2s,box-shadow .2s;}
+.btn-cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(8,84,204,0.4);}
 </style>
 <!-- Vercel Web Analytics -->
 <!-- Vercel Speed Insights -->
@@ -106,7 +107,7 @@ footer{padding:2rem 0;border-top:1px solid rgba(255,255,255,0.07);color:var(--tm
 <nav class="nav">
   <div class="wrap ni">
     <a href="index.html" class="nl">
-      <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="border-radius:8px;flex-shrink:0;"><rect width="40" height="40" rx="8" fill="#1E3A8A"/><path fill-rule="evenodd" fill="white" d="M14 5L21 4L31 36L27 36L23 23L16 27L13 36L8.5 36Z M19 7L23 23L16 27Z"/></svg>
+      <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="border-radius:8px;flex-shrink:0;"><rect width="40" height="40" rx="8" fill="#0854cc"/><path fill-rule="evenodd" fill="white" d="M14 5L21 4L31 36L27 36L23 23L16 27L13 36L8.5 36Z M19 7L23 23L16 27Z"/></svg>
       <span class="lt" style="font-size:1.1rem;color:var(--tx);">Aurevon</span>
     </a>
     <div class="nk">
@@ -126,7 +127,7 @@ footer{padding:2rem 0;border-top:1px solid rgba(255,255,255,0.07);color:var(--tm
   <div class="mesh"><div class="blob" style="width:520px;height:520px;top:-120px;right:-100px;background:var(--o1);opacity:0.12;"></div><div class="blob" style="width:320px;height:320px;bottom:-80px;left:-60px;background:var(--o2);opacity:0.09;"></div></div>
   <div class="wrap si">
     <picture><source srcset="/assets/MAIN%20AUREVON%20HEADER.webp" type="image/webp"><img src="/assets/MAIN AUREVON HEADER.png" alt="Aurevon Labs — A Subsidiary of Aurevon Ventures LLC" onerror="this.style.display='none'" class="rv" style="max-width:920px;width:100%;height:auto;border-radius:14px;margin:0 auto 1.2rem;display:block;border:1px solid rgba(255,255,255,0.06);"></picture>
-    <h1 class="rv lt" style="font-size:clamp(2.2rem,5.5vw,3.8rem);margin:0 0 1.6rem;background:linear-gradient(135deg,var(--o1),var(--o2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.05;">Aurevon Labs</h1>
+    <h1 class="rv lt" style="font-size:clamp(2.2rem,5.5vw,3.8rem);margin:0 0 1.6rem;background:linear-gradient(135deg,var(--o1),#0a6cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.05;">Aurevon Labs</h1>
     <div class="rv" style="display:flex;gap:0.8rem;justify-content:center;flex-wrap:wrap;">
       <a href="#community-nft" class="btn">Get Community NFT →</a>
       <a href="https://discord.gg/2fwFjMEh" target="_blank" class="discord-btn"><svg width="20" height="15" viewBox="0 0 71 55" fill="none"><path d="M60.1 4.9A58.5 58.5 0 0045.4.2a.2.2 0 00-.2.1 40.8 40.8 0 00-1.8 3.7 54 54 0 00-16.2 0A37.4 37.4 0 0025.4.3a.2.2 0 00-.2-.1A58.4 58.4 0 0010.5 4.9a.2.2 0 00-.1.1C1.5 18.7-.9 32.2.3 45.5v.1a58.8 58.8 0 0017.7 9a.2.2 0 00.3-.1 42 42 0 003.6-5.9.2.2 0 00-.1-.3 38.8 38.8 0 01-5.5-2.6.2.2 0 01 0-.4l1.1-.9a.2.2 0 01.2 0 42 42 0 0035.6 0 .2.2 0 01.2 0l1.1.9a.2.2 0 010 .4 36.4 36.4 0 01-5.5 2.6.2.2 0 00-.1.3 47.2 47.2 0 003.6 5.9.2.2 0 00.3.1A58.6 58.6 0 0070.4 45.6v-.1c1.4-15-2.3-28.4-9.8-40.1a.2.2 0 00-.1-.1h0zM23.7 37.3c-3.5 0-6.3-3.2-6.3-7.1s2.8-7.1 6.3-7.1 6.4 3.2 6.3 7.1c0 3.9-2.8 7.1-6.3 7.1zm23.3 0c-3.5 0-6.3-3.2-6.3-7.1s2.8-7.1 6.3-7.1 6.4 3.2 6.3 7.1c0 3.9-2.8 7.1-6.3 7.1z" fill="white"/></svg>Join the Community</a>
@@ -145,10 +146,10 @@ footer{padding:2rem 0;border-top:1px solid rgba(255,255,255,0.07);color:var(--tm
 
       <!-- MONTHLY / 001 GENESIS -->
       <div class="comm-card">
-        <div class="cc-icon" style="font-size:0;width:80px;height:80px;margin:0 auto 0.7rem;"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;"><defs><linearGradient id="genBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1E3A8A"/><stop offset="100%" stop-color="#162D6E"/></linearGradient></defs><rect x="10" y="10" width="180" height="180" rx="36" fill="url(#genBg)"/><rect x="12" y="12" width="176" height="176" rx="34" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/><path d="M50 50 L90 50 L90 100 L140 100 L140 150 L50 150 Z" fill="white" opacity="0.95"/><rect x="100" y="50" width="45" height="36" rx="8" fill="white" opacity="0.6"/></svg></div>
+        <div class="cc-icon" style="font-size:0;width:80px;height:80px;margin:0 auto 0.7rem;"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;"><defs><linearGradient id="genBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0854cc"/><stop offset="100%" stop-color="#162D6E"/></linearGradient></defs><rect x="10" y="10" width="180" height="180" rx="36" fill="url(#genBg)"/><rect x="12" y="12" width="176" height="176" rx="34" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/><path d="M50 50 L90 50 L90 100 L140 100 L140 150 L50 150 Z" fill="white" opacity="0.95"/><rect x="100" y="50" width="45" height="36" rx="8" fill="white" opacity="0.6"/></svg></div>
         <div class="cc-name" style="font-size:0.75rem;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:0.25rem;">001 GENESIS</div>
         <h3 class="cc-name">Community Monthly</h3>
-        <div class="cc-price">$29.99<span style="font-size:0.85rem;color:var(--tm);font-family:'DM Sans',sans-serif;">/mo</span></div>
+        <div class="cc-price">$29.99<span style="font-size:0.85rem;color:var(--tm);font-family:'Satoshi','DM Sans',sans-serif;">/mo</span></div>
         <div class="cc-billing">Cancel anytime</div>
         <ul class="cc-list">
           <li>Community Member Shield NFT</li>
@@ -190,7 +191,7 @@ footer{padding:2rem 0;border-top:1px solid rgba(255,255,255,0.07);color:var(--tm
 </section>
 
 <!-- NFT TIERS -->
-<section class="noise" id="tiers" style="background:linear-gradient(180deg,transparent,rgba(30,58,138,0.03),transparent);">
+<section class="noise" id="tiers" style="background:linear-gradient(180deg,transparent,rgba(8,84,204,0.03),transparent);">
   <div class="wrap si" style="text-align:center;">
     <h2 class="h2 rv" style="margin-bottom:2rem;">Underwriting Package Shields</h2>
     <div class="tier-compare rv">
@@ -269,19 +270,19 @@ footer{padding:2rem 0;border-top:1px solid rgba(255,255,255,0.07);color:var(--tm
 <!-- NFT COLLECTION LINK -->
 <section class="noise short" id="nft-collection" style="text-align:center;padding:2rem 0 4rem;">
   <div class="wrap si">
-    <div class="rv" style="background:rgba(255,255,255,0.03);border:1px solid rgba(30,58,138,0.18);border-radius:16px;padding:1.5rem 2rem;max-width:700px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
-      <h2 style="font-family:'Archivo Black',sans-serif;font-size:1.05rem;color:#f0ede8;margin:0;text-align:left;">Browse All Aurevon Shields</h2>
+    <div class="rv" style="background:rgba(255,255,255,0.03);border:1px solid rgba(8,84,204,0.18);border-radius:16px;padding:1.5rem 2rem;max-width:700px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
+      <h2 style="font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1.05rem;color:#eef2fb;margin:0;text-align:left;">Browse All Aurevon Shields</h2>
       <a href="aurevon-nft.html" class="btn" style="white-space:nowrap;">View NFT Gallery →</a>
     </div>
   </div>
 </section>
 
 <style>
-.aurevon-global-foot{margin-top:0;padding:1.6rem 1rem;border-top:1px solid rgba(255,255,255,0.07);background:#050510;color:#6b6760;font-size:0.78rem;font-family:'DM Sans',sans-serif;}
+.aurevon-global-foot{margin-top:0;padding:1.6rem 1rem;border-top:1px solid rgba(255,255,255,0.07);background:#090c14;color:#7a84a0;font-size:0.78rem;font-family:'Satoshi','DM Sans',sans-serif;}
 .aurevon-global-foot .row{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;}
 .aurevon-global-foot .links{display:flex;gap:1.2rem;flex-wrap:wrap;}
-.aurevon-global-foot a{color:#b8b3ab;text-decoration:none;transition:color .2s;}
-.aurevon-global-foot a:hover{color:#1E3A8A;}
+.aurevon-global-foot a{color:#9aa4bd;text-decoration:none;transition:color .2s;}
+.aurevon-global-foot a:hover{color:#4da3ff;}
 .aurevon-global-foot .social{display:flex;gap:.8rem;align-items:center;}
 </style>
 <footer class="aurevon-global-foot">
@@ -371,7 +372,7 @@ document.querySelectorAll('[data-pay]').forEach(btn => {
     <button class="aurevon-pay-close" type="button" aria-label="Close">&times;</button>
     <div class="aurevon-pay-head">
       <div class="aurevon-pay-logo">
-        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="border-radius:8px;flex-shrink:0;"><rect width="40" height="40" rx="8" fill="#1E3A8A"/><path fill-rule="evenodd" fill="white" d="M14 5L21 4L31 36L27 36L23 23L16 27L13 36L8.5 36Z M19 7L23 23L16 27Z"/></svg>
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="border-radius:8px;flex-shrink:0;"><rect width="40" height="40" rx="8" fill="#0854cc"/><path fill-rule="evenodd" fill="white" d="M14 5L21 4L31 36L27 36L23 23L16 27L13 36L8.5 36Z M19 7L23 23L16 27Z"/></svg>
         <div>
           <div class="aurevon-pay-brand">Aurevon</div>
           <div class="aurevon-pay-secure">Secure Checkout · 256-bit TLS</div>
@@ -417,35 +418,35 @@ document.querySelectorAll('[data-pay]').forEach(btn => {
 </div>
 
 <style>
-.aurevon-pay-modal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;font-family:'DM Sans',sans-serif;}
+.aurevon-pay-modal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;font-family:'Satoshi','DM Sans',sans-serif;}
 .aurevon-pay-modal.open{display:flex;}
 .aurevon-pay-overlay{position:absolute;inset:0;background:rgba(6,6,8,0.86);backdrop-filter:blur(8px);}
-.aurevon-pay-card{position:relative;background:linear-gradient(180deg,#111827,#0A0A0A);border:1px solid rgba(59,130,246,0.18);border-radius:18px;width:min(520px,92vw);max-height:92vh;overflow:hidden;box-shadow:0 30px 80px rgba(30,58,138,0.18),0 0 0 1px rgba(59,130,246,0.08);display:flex;flex-direction:column;}
-.aurevon-pay-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#1E3A8A,#3B82F6,#1E40AF);}
-.aurevon-pay-close{position:absolute;top:12px;right:14px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:#f0ede8;font-size:1.4rem;line-height:1;cursor:pointer;z-index:2;transition:background .2s;}
-.aurevon-pay-close:hover{background:rgba(30,58,138,0.2);border-color:rgba(30,58,138,0.4);}
+.aurevon-pay-card{position:relative;background:linear-gradient(180deg,#0d111c,#05070c);border:1px solid rgba(10,108,255,0.18);border-radius:18px;width:min(520px,92vw);max-height:92vh;overflow:hidden;box-shadow:0 30px 80px rgba(8,84,204,0.18),0 0 0 1px rgba(10,108,255,0.08);display:flex;flex-direction:column;}
+.aurevon-pay-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#0854cc,#0a6cff,#0854cc);}
+.aurevon-pay-close{position:absolute;top:12px;right:14px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:#eef2fb;font-size:1.4rem;line-height:1;cursor:pointer;z-index:2;transition:background .2s;}
+.aurevon-pay-close:hover{background:rgba(8,84,204,0.2);border-color:rgba(8,84,204,0.4);}
 .aurevon-pay-head{padding:1.4rem 1.6rem 1rem;border-bottom:1px solid rgba(255,255,255,0.05);}
 .aurevon-pay-logo{display:flex;align-items:center;gap:0.7rem;}
-.aurevon-pay-brand{font-family:'Archivo Black',sans-serif;font-size:1.05rem;color:#f0ede8;letter-spacing:-0.02em;}
-.aurevon-pay-secure{font-size:0.7rem;color:#6b6760;letter-spacing:0.06em;}
+.aurevon-pay-brand{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1.05rem;color:#eef2fb;letter-spacing:-0.02em;}
+.aurevon-pay-secure{font-size:0.7rem;color:#7a84a0;letter-spacing:0.06em;}
 .aurevon-pay-body{padding:1.2rem 1.6rem 1.6rem;overflow-y:auto;}
-.aurevon-pay-summary{background:linear-gradient(180deg,rgba(30,58,138,0.08),rgba(30,58,138,0.02));border:1px solid rgba(30,58,138,0.18);border-radius:12px;padding:1rem 1.1rem;margin-bottom:1.1rem;}
-.aurevon-pay-tier{font-size:0.7rem;color:#3B82F6;text-transform:uppercase;letter-spacing:0.14em;font-weight:700;margin-bottom:0.35rem;}
-.aurevon-pay-amount{font-family:'Archivo Black',sans-serif;font-size:1.8rem;color:#f0ede8;line-height:1;margin-bottom:0.35rem;}
-.aurevon-pay-desc{font-size:0.78rem;color:#b8b3ab;line-height:1.5;}
+.aurevon-pay-summary{background:linear-gradient(180deg,rgba(8,84,204,0.08),rgba(8,84,204,0.02));border:1px solid rgba(8,84,204,0.18);border-radius:12px;padding:1rem 1.1rem;margin-bottom:1.1rem;}
+.aurevon-pay-tier{font-size:0.7rem;color:#2e85ff;text-transform:uppercase;letter-spacing:0.14em;font-weight:700;margin-bottom:0.35rem;}
+.aurevon-pay-amount{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1.8rem;color:#eef2fb;line-height:1;margin-bottom:0.35rem;}
+.aurevon-pay-desc{font-size:0.78rem;color:#9aa4bd;line-height:1.5;}
 .aurevon-pay-tabs{display:flex;flex-wrap:wrap;gap:6px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;padding:5px;margin-bottom:1.1rem;}
 .aurevon-pay-tab[hidden]{display:none;}
-.aurevon-pay-tab{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0.6rem 0.4rem;background:transparent;border:none;border-radius:7px;color:#b8b3ab;font-size:0.72rem;font-weight:600;cursor:pointer;transition:background .2s,color .2s;font-family:inherit;}
-.aurevon-pay-tab:hover{background:rgba(255,255,255,0.04);color:#f0ede8;}
-.aurevon-pay-tab.active{background:linear-gradient(135deg,#1E3A8A,#3B82F6);color:#fff;font-weight:700;box-shadow:0 4px 14px rgba(30,58,138,0.35);}
+.aurevon-pay-tab{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0.6rem 0.4rem;background:transparent;border:none;border-radius:7px;color:#9aa4bd;font-size:0.72rem;font-weight:600;cursor:pointer;transition:background .2s,color .2s;font-family:inherit;}
+.aurevon-pay-tab:hover{background:rgba(255,255,255,0.04);color:#eef2fb;}
+.aurevon-pay-tab.active{background:linear-gradient(135deg,#0854cc,#0a6cff);color:#fff;font-weight:700;box-shadow:0 4px 14px rgba(8,84,204,0.35);}
 .aurevon-pay-tab.active svg rect:first-child{filter:brightness(0.9);}
 .aurevon-pay-content{min-height:140px;}
-.aurevon-pay-cta{width:100%;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0.95rem 1.4rem;border:none;border-radius:10px;font-family:'Archivo Black',sans-serif;font-size:0.95rem;cursor:pointer;text-decoration:none;background:linear-gradient(135deg,#1E3A8A,#3B82F6);color:#fff;box-shadow:0 8px 24px rgba(30,58,138,0.32);transition:transform .2s,box-shadow .2s;letter-spacing:0.02em;margin-top:0.4rem;}
-.aurevon-pay-cta:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(30,58,138,0.45);color:#fff;}
-.aurevon-pay-info{font-size:0.85rem;color:#b8b3ab;line-height:1.6;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;padding:0.85rem 1rem;margin-bottom:0.7rem;}
-.aurevon-pay-info strong{color:#f0ede8;}
-.aurevon-pay-info .pmlogo{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,rgba(30,58,138,0.1),rgba(59,130,246,0.05));padding:3px 9px;border-radius:6px;margin-bottom:0.55rem;font-weight:700;color:#3B82F6;font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;}
-.aurevon-pay-trust{margin-top:1rem;display:flex;justify-content:center;align-items:center;gap:0.55rem;flex-wrap:wrap;font-size:0.68rem;color:#6b6760;}
+.aurevon-pay-cta{width:100%;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0.95rem 1.4rem;border:none;border-radius:10px;font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:0.95rem;cursor:pointer;text-decoration:none;background:linear-gradient(135deg,#0854cc,#0a6cff);color:#fff;box-shadow:0 8px 24px rgba(8,84,204,0.32);transition:transform .2s,box-shadow .2s;letter-spacing:0.02em;margin-top:0.4rem;}
+.aurevon-pay-cta:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(8,84,204,0.45);color:#fff;}
+.aurevon-pay-info{font-size:0.85rem;color:#9aa4bd;line-height:1.6;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;padding:0.85rem 1rem;margin-bottom:0.7rem;}
+.aurevon-pay-info strong{color:#eef2fb;}
+.aurevon-pay-info .pmlogo{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,rgba(8,84,204,0.1),rgba(10,108,255,0.05));padding:3px 9px;border-radius:6px;margin-bottom:0.55rem;font-weight:700;color:#2e85ff;font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;}
+.aurevon-pay-trust{margin-top:1rem;display:flex;justify-content:center;align-items:center;gap:0.55rem;flex-wrap:wrap;font-size:0.68rem;color:#7a84a0;}
 @media(max-width:520px){.aurevon-pay-tab{flex-basis:calc(50% - 3px);}}
 </style>
 

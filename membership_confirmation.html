@@ -27,18 +27,19 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
 <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
+  <link rel="stylesheet" href="/theme/labs-theme.css">
+<style>
     /* ── Reset ── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { font-size: 16px; }
     body {
-      background: #0A0A0A;
-      color: #f0ede8;
-      font-family: 'DM Sans', sans-serif;
+      background: #05070c;
+      color: #eef2fb;
+      font-family: 'Satoshi','DM Sans', sans-serif;
       min-height: 100vh;
       line-height: 1.6;
     }
-    a { color: #1E3A8A; text-decoration: none; }
+    a { color: #4da3ff; text-decoration: none; }
     a:hover { text-decoration: underline; }
 
     /* ── Gate ── */
@@ -59,18 +60,18 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       text-align: center;
     }
     .aurevon-gate-card h2 {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 1.6rem;
       margin-bottom: 1rem;
-      background: linear-gradient(135deg,#1E3A8A,#3B82F6);
+      background: linear-gradient(135deg,#0854cc,#0a6cff);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    .aurevon-gate-card p { color: #b8b3ab; margin-bottom: 1.8rem; }
+    .aurevon-gate-card p { color: #9aa4bd; margin-bottom: 1.8rem; }
     .aurevon-gate-card .btn-primary {
       display: inline-block;
       padding: 0.8rem 1.8rem;
-      background: linear-gradient(135deg,#1E3A8A,#3B82F6);
+      background: linear-gradient(135deg,#0854cc,#0a6cff);
       color: #fff;
       border-radius: 8px;
       font-weight: 700;
@@ -90,23 +91,23 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       border-bottom: 1px solid rgba(255,255,255,0.06);
     }
     .top-nav .logo {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 1.35rem;
-      background: linear-gradient(135deg,#1E3A8A,#3B82F6);
+      background: linear-gradient(135deg,#0854cc,#0a6cff);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       text-decoration: none;
     }
     .top-nav .back-link {
       font-size: 0.88rem;
-      color: #b8b3ab;
+      color: #9aa4bd;
       display: flex;
       align-items: center;
       gap: 0.3rem;
       text-decoration: none;
       transition: color .2s;
     }
-    .top-nav .back-link:hover { color: #f0ede8; text-decoration: none; }
+    .top-nav .back-link:hover { color: #eef2fb; text-decoration: none; }
 
     /* ── Page shell ── */
     .page-content {
@@ -123,12 +124,12 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       width: 80px;
       height: 80px;
       border-radius: 50%;
-      background: linear-gradient(135deg,#1E3A8A,#3B82F6);
+      background: linear-gradient(135deg,#0854cc,#0a6cff);
       display: flex;
       align-items: center;
       justify-content: center;
       margin: 0 auto 1.4rem;
-      box-shadow: 0 12px 40px rgba(30,58,138,0.35);
+      box-shadow: 0 12px 40px rgba(8,84,204,0.35);
       animation: check-pulse 2.5s ease-in-out infinite;
     }
     .check-circle svg { width: 42px; height: 42px; }
@@ -139,19 +140,19 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     }
     @keyframes draw { to { stroke-dashoffset: 0; } }
     @keyframes check-pulse {
-      0%,100% { transform: scale(1); box-shadow: 0 12px 40px rgba(30,58,138,0.35); }
-      50%      { transform: scale(1.04); box-shadow: 0 14px 50px rgba(30,58,138,0.5); }
+      0%,100% { transform: scale(1); box-shadow: 0 12px 40px rgba(8,84,204,0.35); }
+      50%      { transform: scale(1.04); box-shadow: 0 14px 50px rgba(8,84,204,0.5); }
     }
 
     .hero h1 {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: clamp(1.8rem, 4vw, 2.6rem);
       margin-bottom: 0.75rem;
-      background: linear-gradient(135deg,#1E3A8A,#3B82F6);
+      background: linear-gradient(135deg,#0854cc,#0a6cff);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    .hero .subtitle { color: #b8b3ab; font-size: 1.05rem; max-width: 520px; margin: 0 auto; }
+    .hero .subtitle { color: #9aa4bd; font-size: 1.05rem; max-width: 520px; margin: 0 auto; }
 
     /* ── Cards ── */
     .card {
@@ -162,7 +163,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       margin-bottom: 1.6rem;
     }
     .card h3 {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 1.05rem;
       margin-bottom: 1.2rem;
       letter-spacing: 0.02em;
@@ -171,7 +172,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       font-size: 0.72rem;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      color: #1E3A8A;
+      color: #4da3ff;
       margin-bottom: 0.5rem;
     }
 
@@ -188,7 +189,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     .shield-svg {
       width: 140px;
       height: auto;
-      filter: drop-shadow(0 8px 32px rgba(30,58,138,0.4));
+      filter: drop-shadow(0 8px 32px rgba(8,84,204,0.4));
       animation: shield-spin 18s linear infinite;
     }
     .shield-svg.chrome {
@@ -199,7 +200,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       100% { transform: perspective(600px) rotateY(360deg); }
     }
     .nft-preview .nft-caption {
-      color: #b8b3ab;
+      color: #9aa4bd;
       font-size: 0.92rem;
       max-width: 380px;
       margin: 0 auto;
@@ -207,10 +208,10 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     .nft-preview .nft-tag {
       display: inline-block;
       margin-bottom: 1rem;
-      background: linear-gradient(135deg,#1E3A8A,#3B82F6);
+      background: linear-gradient(135deg,#0854cc,#0a6cff);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 0.88rem;
       letter-spacing: 0.06em;
     }
@@ -225,7 +226,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       color: #d4cfc8;
     }
     .checklist li .step-icon { font-size: 1.25rem; flex-shrink: 0; line-height: 1.4; }
-    .checklist li.done { color: #f0ede8; }
+    .checklist li.done { color: #eef2fb; }
     .checklist li.done .step-icon { opacity: 1; }
 
     /* ── Buttons ── */
@@ -234,7 +235,7 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       align-items: center;
       gap: 0.4rem;
       padding: 0.85rem 2rem;
-      background: linear-gradient(135deg,#1E3A8A,#3B82F6);
+      background: linear-gradient(135deg,#0854cc,#0a6cff);
       color: #fff !important;
       border-radius: 8px;
       font-weight: 700;
@@ -259,10 +260,10 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       font-size: 0.72rem;
       text-transform: uppercase;
       letter-spacing: 0.09em;
-      color: #6b6760;
+      color: #7a84a0;
       margin-bottom: 0.2rem;
     }
-    .receipt-row .rc-val { font-size: 0.95rem; color: #f0ede8; font-weight: 600; }
+    .receipt-row .rc-val { font-size: 0.95rem; color: #eef2fb; font-weight: 600; }
 
     /* ── Benefits list ── */
     .benefits-list { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
@@ -275,15 +276,15 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     }
     .benefits-list li::before {
       content: "▸";
-      color: #1E3A8A;
+      color: #4da3ff;
       flex-shrink: 0;
       margin-top: 0.05em;
     }
 
     /* ── Cross-sell ── */
     .crosssell-card {
-      background: rgba(30,58,138,0.06);
-      border: 1px solid rgba(30,58,138,0.18);
+      background: rgba(8,84,204,0.06);
+      border: 1px solid rgba(8,84,204,0.18);
       border-radius: 14px;
       padding: 1.8rem 2rem;
       margin-bottom: 1.6rem;
@@ -292,32 +293,32 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
       font-size: 0.72rem;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      color: #1E3A8A;
+      color: #4da3ff;
       margin-bottom: 0.5rem;
     }
     .crosssell-card h3 {
-      font-family: 'Archivo Black', sans-serif;
+      font-family: 'Cabinet Grotesk','Archivo Black', sans-serif;
       font-size: 1.05rem;
       margin-bottom: 0.6rem;
     }
-    .crosssell-card p { color: #b8b3ab; font-size: 0.92rem; margin-bottom: 1.2rem; }
+    .crosssell-card p { color: #9aa4bd; font-size: 0.92rem; margin-bottom: 1.2rem; }
 
     /* ── Support footer ── */
     .support-note {
       text-align: center;
-      color: #6b6760;
+      color: #7a84a0;
       font-size: 0.85rem;
       margin-top: 2rem;
     }
-    .support-note a { color: #b8b3ab; }
-    .support-note a:hover { color: #1E3A8A; }
+    .support-note a { color: #9aa4bd; }
+    .support-note a:hover { color: #4da3ff; }
 
     /* ── Section spacing ── */
     .section-heading {
       font-size: 0.72rem;
       text-transform: uppercase;
       letter-spacing: 0.12em;
-      color: #1E3A8A;
+      color: #4da3ff;
       margin-bottom: 0.5rem;
     }
   </style>
@@ -406,8 +407,8 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     <!-- Discord + Email CTAs -->
     <div class="card discord-cta">
       <div class="label">Ready Now?</div>
-      <h3 style="font-family:'Archivo Black',sans-serif;font-size:1.05rem;margin-bottom:0.6rem;">Your next steps</h3>
-      <p style="color:#b8b3ab;font-size:0.92rem;margin-bottom:1.2rem;">Your Shield NFT is being delivered to the email you used at checkout. Jump into Discord now or check your inbox for your NFT delivery.</p>
+      <h3 style="font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1.05rem;margin-bottom:0.6rem;">Your next steps</h3>
+      <p style="color:#9aa4bd;font-size:0.92rem;margin-bottom:1.2rem;">Your Shield NFT is being delivered to the email you used at checkout. Jump into Discord now or check your inbox for your NFT delivery.</p>
       <div style="display:flex;gap:0.8rem;flex-wrap:wrap;justify-content:center;">
         <a href="https://discord.gg/2fwFjMEh" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display:inline-flex;align-items:center;gap:8px;background:#5865F2;">
           <svg width="18" height="14" viewBox="0 0 71 55" fill="none"><path d="M60.1 4.9A58.5 58.5 0 0045.4.2a.2.2 0 00-.2.1 40.8 40.8 0 00-1.8 3.7 54 54 0 00-16.2 0A37.4 37.4 0 0025.4.3a.2.2 0 00-.2-.1A58.4 58.4 0 0010.5 4.9a.2.2 0 00-.1.1C1.5 18.7-.9 32.2.3 45.5v.1a58.8 58.8 0 0017.7 9a.2.2 0 00.3-.1 42 42 0 003.6-5.9.2.2 0 00-.1-.3 38.8 38.8 0 01-5.5-2.6.2.2 0 01 0-.4l1.1-.9a.2.2 0 01.2 0 42 42 0 0035.6 0 .2.2 0 01.2 0l1.1.9a.2.2 0 010 .4 36.4 36.4 0 01-5.5 2.6.2.2 0 00-.1.3 47.2 47.2 0 003.6 5.9.2.2 0 00.3.1A58.6 58.6 0 0070.4 45.6v-.1c1.4-15-2.3-28.4-9.8-40.1a.2.2 0 00-.1-.1h0zM23.7 37.3c-3.5 0-6.3-3.2-6.3-7.1s2.8-7.1 6.3-7.1 6.4 3.2 6.3 7.1c0 3.9-2.8 7.1-6.3 7.1zm23.3 0c-3.5 0-6.3-3.2-6.3-7.1s2.8-7.1 6.3-7.1 6.4 3.2 6.3 7.1c0 3.9-2.8 7.1-6.3 7.1z" fill="white"/></svg>
@@ -461,11 +462,11 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
      ============================================================ -->
 
 <style>
-.aurevon-global-foot{margin-top:0;padding:1.6rem 1rem;border-top:1px solid rgba(255,255,255,0.07);background:#050510;color:#6b6760;font-size:0.78rem;font-family:'DM Sans',sans-serif;}
+.aurevon-global-foot{margin-top:0;padding:1.6rem 1rem;border-top:1px solid rgba(255,255,255,0.07);background:#090c14;color:#7a84a0;font-size:0.78rem;font-family:'Satoshi','DM Sans',sans-serif;}
 .aurevon-global-foot .row{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;}
 .aurevon-global-foot .links{display:flex;gap:1.2rem;flex-wrap:wrap;}
-.aurevon-global-foot a{color:#b8b3ab;text-decoration:none;transition:color .2s;}
-.aurevon-global-foot a:hover{color:#1E3A8A;}
+.aurevon-global-foot a{color:#9aa4bd;text-decoration:none;transition:color .2s;}
+.aurevon-global-foot a:hover{color:#4da3ff;}
 .aurevon-global-foot .social{display:flex;gap:.8rem;align-items:center;}
 </style>
 <footer class="aurevon-global-foot">
@@ -521,18 +522,18 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
   var SVG_GENESIS = '<svg class="shield-svg" viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">' +
     '<defs>' +
       '<linearGradient id="gen-grad" x1="0%" y1="0%" x2="100%" y2="100%">' +
-        '<stop offset="0%" stop-color="#1E3A8A"/>' +
-        '<stop offset="100%" stop-color="#3B82F6"/>' +
+        '<stop offset="0%" stop-color="#0854cc"/>' +
+        '<stop offset="100%" stop-color="#0a6cff"/>' +
       '</linearGradient>' +
       '<filter id="gen-glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>' +
     '</defs>' +
     '<path d="M100 10 L185 45 L185 130 Q185 190 100 230 Q15 190 15 130 L15 45 Z" fill="url(#gen-grad)" filter="url(#gen-glow)" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>' +
     '<path d="M100 30 L168 58 L168 128 Q168 178 100 210 Q32 178 32 128 L32 58 Z" fill="rgba(0,0,0,0.18)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>' +
-    '<text x="100" y="105" text-anchor="middle" font-family="Archivo Black,sans-serif" font-size="38" fill="#fff" opacity="0.95">001</text>' +
-    '<text x="100" y="133" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" fill="rgba(255,255,255,0.75)" letter-spacing="3">GENESIS</text>' +
-    '<text x="100" y="152" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.45)" letter-spacing="2">AUREVON</text>' +
+    '<text x="100" y="105" text-anchor="middle" font-family="Cabinet Grotesk,Archivo Black,sans-serif" font-size="38" fill="#fff" opacity="0.95">001</text>' +
+    '<text x="100" y="133" text-anchor="middle" font-family="Satoshi,DM Sans,sans-serif" font-size="13" fill="rgba(255,255,255,0.75)" letter-spacing="3">GENESIS</text>' +
+    '<text x="100" y="152" text-anchor="middle" font-family="Satoshi,DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.45)" letter-spacing="2">AUREVON</text>' +
     '<circle cx="100" cy="68" r="16" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>' +
-    '<text x="100" y="74" text-anchor="middle" font-family="Archivo Black,sans-serif" font-size="12" fill="#fff">AV</text>' +
+    '<text x="100" y="74" text-anchor="middle" font-family="Cabinet Grotesk,Archivo Black,sans-serif" font-size="12" fill="#fff">AV</text>' +
   '</svg>';
 
   // 004 Chrome — metallic shield
@@ -552,11 +553,11 @@ window.addEventListener('unhandledrejection',function(e){var m=e.reason&&(e.reas
     '</defs>' +
     '<path d="M100 10 L185 45 L185 130 Q185 190 100 230 Q15 190 15 130 L15 45 Z" fill="url(#chr-grad)" filter="url(#chr-glow)" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>' +
     '<path d="M100 30 L168 58 L168 128 Q168 178 100 210 Q32 178 32 128 L32 58 Z" fill="url(#chr-inner)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>' +
-    '<text x="100" y="105" text-anchor="middle" font-family="Archivo Black,sans-serif" font-size="38" fill="#1a2a3a" opacity="0.85">004</text>' +
-    '<text x="100" y="133" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" fill="rgba(20,40,60,0.7)" letter-spacing="3">CHROME</text>' +
-    '<text x="100" y="152" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(20,40,60,0.4)" letter-spacing="2">AUREVON</text>' +
+    '<text x="100" y="105" text-anchor="middle" font-family="Cabinet Grotesk,Archivo Black,sans-serif" font-size="38" fill="#1a2a3a" opacity="0.85">004</text>' +
+    '<text x="100" y="133" text-anchor="middle" font-family="Satoshi,DM Sans,sans-serif" font-size="13" fill="rgba(20,40,60,0.7)" letter-spacing="3">CHROME</text>' +
+    '<text x="100" y="152" text-anchor="middle" font-family="Satoshi,DM Sans,sans-serif" font-size="8" fill="rgba(20,40,60,0.4)" letter-spacing="2">AUREVON</text>' +
     '<circle cx="100" cy="68" r="16" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>' +
-    '<text x="100" y="74" text-anchor="middle" font-family="Archivo Black,sans-serif" font-size="12" fill="#1a2a3a" opacity="0.8">AV</text>' +
+    '<text x="100" y="74" text-anchor="middle" font-family="Cabinet Grotesk,Archivo Black,sans-serif" font-size="12" fill="#1a2a3a" opacity="0.8">AV</text>' +
   '</svg>';
 
   /* ── Tier config ── */

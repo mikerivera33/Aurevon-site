@@ -11,54 +11,55 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/theme/labs-theme.css">
 <style>
 :root {
-  --bg:#0A0A0A;--surface:#111827;--text:#f0ede8;--text2:#b8b3ab;--muted:#6b6760;
-  --o1:#1E3A8A;--o2:#3B82F6;--o3:#1E40AF;
+  --bg:#05070c;--surface:#0d111c;--text:#eef2fb;--text2:#9aa4bd;--muted:#7a84a0;
+  --o1:#0854cc;--o2:#2e85ff;--o3:#0854cc;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
-html,body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden;}
-.logo-text{font-family:'Archivo Black',sans-serif;letter-spacing:-0.02em;}
+html,body{background:var(--bg);color:var(--text);font-family:'Satoshi','DM Sans',sans-serif;overflow-x:hidden;}
+.logo-text{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;letter-spacing:-0.02em;}
 
 /* ── NAV ── */
-.site-nav{display:flex;align-items:center;justify-content:space-between;padding:16px 32px;border-bottom:1px solid rgba(255,255,255,0.06);background:#0A0A0A;position:sticky;top:0;z-index:100;}
+.site-nav{display:flex;align-items:center;justify-content:space-between;padding:16px 32px;border-bottom:1px solid rgba(255,255,255,0.06);background:#05070c;position:sticky;top:0;z-index:100;}
 .nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none;}
-.nav-brand span{font-family:'Archivo Black',sans-serif;font-size:1.2rem;color:var(--text);}
+.nav-brand span{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1.2rem;color:var(--text);}
 .nav-links{display:flex;gap:20px;align-items:center;}
 .nav-links a{color:var(--text2);text-decoration:none;font-size:0.85rem;font-weight:500;transition:color .2s;}
-.nav-links a:hover{color:var(--o1);}
+.nav-links a:hover{color:#4da3ff;}
 .nav-links a.home-link{color:var(--o2);}
 
 /* ── HEADER ── */
 .header{text-align:center;padding:40px 24px 0;}
-.header h1{font-family:'Archivo Black',sans-serif;font-size:clamp(2rem,5vw,3.4rem);background:linear-gradient(135deg,var(--o1),var(--o2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.08;margin-bottom:14px;}
+.header h1{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:clamp(2rem,5vw,3.4rem);background:linear-gradient(135deg,var(--o1),#0a6cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.08;margin-bottom:14px;}
 .perks{color:var(--text2);font-size:0.92rem;line-height:1.6;max-width:560px;margin:0 auto;}
 
 /* ── PASS GROUPS ── */
 .group{max-width:1040px;margin:64px auto 0;padding:0 24px;text-align:center;}
 .group:last-of-type{margin-bottom:80px;}
-.group h2{font-family:'Archivo Black',sans-serif;font-size:1.4rem;color:var(--text);margin-bottom:24px;}
+.group h2{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1.4rem;color:var(--text);margin-bottom:24px;}
 .collection{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,300px));justify-content:center;gap:28px;margin-bottom:28px;text-align:left;}
 @media(max-width:480px){.collection{grid-template-columns:1fr;}}
 .note{font-size:0.82rem;color:var(--muted);margin-bottom:16px;}
 
 /* ── CARD ── */
 .nft-card{background:var(--surface);border:1px solid rgba(255,255,255,0.06);border-radius:18px;overflow:hidden;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease;display:flex;flex-direction:column;}
-.nft-card:hover{transform:translateY(-5px);box-shadow:0 28px 70px rgba(30,58,138,0.14);border-color:rgba(30,58,138,0.35);}
+.nft-card:hover{transform:translateY(-5px);box-shadow:0 28px 70px rgba(8,84,204,0.14);border-color:rgba(8,84,204,0.35);}
 .nft-image-wrap{position:relative;width:100%;aspect-ratio:1/1;overflow:hidden;background:#080810;}
 .nft-image-wrap svg,.nft-image-wrap img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;}
 .nft-info{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1;}
-.nft-name{font-family:'Archivo Black',sans-serif;font-size:1.1rem;background:linear-gradient(135deg,var(--o1),var(--o2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.nft-name{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1.1rem;background:linear-gradient(135deg,var(--o1),#0a6cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
 .nft-desc{font-size:0.85rem;color:var(--text2);}
-.nft-price{font-family:'Archivo Black',sans-serif;font-size:1rem;color:var(--text);margin-bottom:8px;}
-.nft-view-pass-btn{align-self:flex-start;margin-top:auto;padding:8px 16px;background:linear-gradient(135deg,rgba(30,58,138,0.7),rgba(59,130,246,0.5));color:#e0f0ff;font-size:0.75rem;letter-spacing:0.08em;text-decoration:none;border-radius:8px;border:1px solid rgba(100,180,255,0.3);}
+.nft-price{font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:1rem;color:var(--text);margin-bottom:8px;}
+.nft-view-pass-btn{align-self:flex-start;margin-top:auto;padding:8px 16px;background:linear-gradient(135deg,rgba(8,84,204,0.7),rgba(10,108,255,0.5));color:#e0f0ff;font-size:0.75rem;letter-spacing:0.08em;text-decoration:none;border-radius:8px;border:1px solid rgba(100,180,255,0.3);}
 .nft-view-pass-btn:hover{border-color:rgba(100,180,255,0.6);}
 
 /* ── ACTIONS ── */
-.cta-btn{display:inline-block;background:linear-gradient(135deg,var(--o1),var(--o2));color:#fff;text-decoration:none;font-family:'Archivo Black',sans-serif;font-size:0.82rem;padding:10px 22px;border-radius:8px;letter-spacing:0.04em;transition:opacity .2s;cursor:pointer;border:none;}
+.cta-btn{display:inline-block;background:linear-gradient(135deg,var(--o1),#0a6cff);color:#fff;text-decoration:none;font-family:'Cabinet Grotesk','Archivo Black',sans-serif;font-size:0.82rem;padding:10px 22px;border-radius:8px;letter-spacing:0.04em;transition:opacity .2s;cursor:pointer;border:none;}
 .cta-btn:hover{opacity:0.88;}
-.cta-btn.ghost{background:transparent;border:1px solid rgba(59,130,246,0.5);color:var(--o2);}
-.cta-btn.ghost:hover{background:rgba(30,58,138,0.08);}
+.cta-btn.ghost{background:transparent;border:1px solid rgba(10,108,255,0.5);color:var(--o2);}
+.cta-btn.ghost:hover{background:rgba(8,84,204,0.08);}
 </style>
 <!-- Vercel Web Analytics -->
 <!-- Vercel Speed Insights -->
@@ -79,7 +80,7 @@ html,body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-seri
 <!-- NAV -->
 <nav class="site-nav">
   <a class="nav-brand" href="index.html">
-    <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="border-radius:8px;flex-shrink:0;"><rect width="40" height="40" rx="8" fill="#1E3A8A"/><path fill-rule="evenodd" fill="white" d="M14 5L21 4L31 36L27 36L23 23L16 27L13 36L8.5 36Z M19 7L23 23L16 27Z"/></svg>
+    <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="border-radius:8px;flex-shrink:0;"><rect width="40" height="40" rx="8" fill="#0854cc"/><path fill-rule="evenodd" fill="white" d="M14 5L21 4L31 36L27 36L23 23L16 27L13 36L8.5 36Z M19 7L23 23L16 27Z"/></svg>
     <span>Aurevon</span>
   </a>
   <div class="nav-links">
@@ -98,9 +99,9 @@ html,body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-seri
 <section class="group" aria-labelledby="community-passes">
   <h2 id="community-passes">Community Passes</h2>
   <div class="collection">
-  <article class="nft-card" style="border-color:rgba(30,58,138,0.4);">
+  <article class="nft-card" style="border-color:rgba(8,84,204,0.4);">
     <div class="nft-image-wrap">
-      <svg role="img" aria-label="001 Genesis pass" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;"><defs><linearGradient id="g1bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1E3A8A"/><stop offset="100%" stop-color="#162D6E"/></linearGradient></defs><rect x="10" y="10" width="180" height="180" rx="36" fill="url(#g1bg)"/><rect x="12" y="12" width="176" height="176" rx="34" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/><path d="M50 50 L90 50 L90 100 L140 100 L140 150 L50 150 Z" fill="white" opacity="0.95"/><rect x="100" y="50" width="45" height="36" rx="8" fill="white" opacity="0.6"/></svg>
+      <svg role="img" aria-label="001 Genesis pass" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;"><defs><linearGradient id="g1bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0854cc"/><stop offset="100%" stop-color="#162D6E"/></linearGradient></defs><rect x="10" y="10" width="180" height="180" rx="36" fill="url(#g1bg)"/><rect x="12" y="12" width="176" height="176" rx="34" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/><path d="M50 50 L90 50 L90 100 L140 100 L140 150 L50 150 Z" fill="white" opacity="0.95"/><rect x="100" y="50" width="45" height="36" rx="8" fill="white" opacity="0.6"/></svg>
     </div>
     <div class="nft-info">
       <h3 class="nft-name">001 Genesis</h3>
@@ -168,11 +169,11 @@ html,body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-seri
 <!-- FOOTER -->
 
 <style>
-.aurevon-global-foot{margin-top:0;padding:1.6rem 1rem;border-top:1px solid rgba(255,255,255,0.07);background:#050510;color:#6b6760;font-size:0.78rem;font-family:'DM Sans',sans-serif;}
+.aurevon-global-foot{margin-top:0;padding:1.6rem 1rem;border-top:1px solid rgba(255,255,255,0.07);background:#090c14;color:#7a84a0;font-size:0.78rem;font-family:'Satoshi','DM Sans',sans-serif;}
 .aurevon-global-foot .row{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;}
 .aurevon-global-foot .links{display:flex;gap:1.2rem;flex-wrap:wrap;}
-.aurevon-global-foot a{color:#b8b3ab;text-decoration:none;transition:color .2s;}
-.aurevon-global-foot a:hover{color:#1E3A8A;}
+.aurevon-global-foot a{color:#9aa4bd;text-decoration:none;transition:color .2s;}
+.aurevon-global-foot a:hover{color:#4da3ff;}
 .aurevon-global-foot .social{display:flex;gap:.8rem;align-items:center;}
 </style>
 <footer class="aurevon-global-foot">
